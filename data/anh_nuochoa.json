@@ -1,0 +1,341 @@
+{
+  "huong_dan": {
+    "muc_tieu": "Tải ảnh cho từng dòng trong mảng 'anh', lưu đúng đường dẫn ở 'images/products' và 'images/brands' (tính từ thư mục gốc dự án).",
+    "duoi_anh": "Tất cả tệp lưu với đuôi .jpg. Nếu nguồn là png hoặc webp thì chuyển sang jpg trước khi lưu.",
+    "kich_thuoc": "Cạnh dài nhất từ 600 đến 1200 px, dung lượng tối đa 500 KB. Ảnh chai gốc ưu tiên nền trắng hoặc nền trơn, chụp nguyên chai.",
+    "nguon_uu_tien": "Trang chính hãng của thương hiệu (xem 'ten_mien_goi_y'), sau đó đến nhà bán lẻ uy tín như Sephora, Nordstrom, Fragrantica. Với thương hiệu, dùng logo hoặc ảnh cửa hàng.",
+    "ten_mien_goi_y": {
+      "Tom Ford": "tomfordbeauty.com",
+      "Diptyque": "diptyqueparis.com",
+      "Creed": "creedboutique.com",
+      "Maison Francis Kurkdjian": "franciskurkdjian.com",
+      "Byredo": "byredo.com",
+      "Le Labo": "lelabofragrances.com",
+      "Parfums de Marly": "parfums-de-marly.com",
+      "Jo Malone London": "jomalone.com",
+      "Xerjoff": "xerjoff.com",
+      "Maison Margiela": "maisonmargiela-fragrances.com"
+    },
+    "quy_tac": [
+      "Không đổi tên tệp, vì cột hinhanh trong nuochoa.sql dùng đúng các đường dẫn này.",
+      "Dòng nào không tìm được ảnh phù hợp thì bỏ qua và ghi tên dòng đó vào tệp tai_anh_loi.txt.",
+      "Kiểm tra tệp tải về mở được và đúng sản phẩm trước khi lưu.",
+      "Ảnh thuộc bản quyền của thương hiệu, chỉ dùng cho bài tập hoặc demo."
+    ],
+    "tong_so_anh": 39
+  },
+  "anh": [
+    {
+      "loai": "thuonghieu",
+      "thuonghieu": "Tom Ford",
+      "ten": "Tom Ford",
+      "tep_luu": "images/brands/tom-ford.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Tom Ford perfume brand logo"
+    },
+    {
+      "loai": "thuonghieu",
+      "thuonghieu": "Diptyque",
+      "ten": "Diptyque",
+      "tep_luu": "images/brands/diptyque.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Diptyque perfume brand logo"
+    },
+    {
+      "loai": "thuonghieu",
+      "thuonghieu": "Maison Margiela",
+      "ten": "Maison Margiela",
+      "tep_luu": "images/brands/maison-margiela.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Maison Margiela perfume brand logo"
+    },
+    {
+      "loai": "thuonghieu",
+      "thuonghieu": "Creed",
+      "ten": "Creed",
+      "tep_luu": "images/brands/creed.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Creed perfume brand logo"
+    },
+    {
+      "loai": "thuonghieu",
+      "thuonghieu": "Maison Francis Kurkdjian",
+      "ten": "Maison Francis Kurkdjian",
+      "tep_luu": "images/brands/maison-francis-kurkdjian.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Maison Francis Kurkdjian perfume brand logo"
+    },
+    {
+      "loai": "thuonghieu",
+      "thuonghieu": "Byredo",
+      "ten": "Byredo",
+      "tep_luu": "images/brands/byredo.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Byredo perfume brand logo"
+    },
+    {
+      "loai": "thuonghieu",
+      "thuonghieu": "Le Labo",
+      "ten": "Le Labo",
+      "tep_luu": "images/brands/le-labo.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Le Labo perfume brand logo"
+    },
+    {
+      "loai": "thuonghieu",
+      "thuonghieu": "Parfums de Marly",
+      "ten": "Parfums de Marly",
+      "tep_luu": "images/brands/parfums-de-marly.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Parfums de Marly perfume brand logo"
+    },
+    {
+      "loai": "thuonghieu",
+      "thuonghieu": "Jo Malone London",
+      "ten": "Jo Malone London",
+      "tep_luu": "images/brands/jo-malone-london.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Jo Malone London perfume brand logo"
+    },
+    {
+      "loai": "thuonghieu",
+      "thuonghieu": "Xerjoff",
+      "ten": "Xerjoff",
+      "tep_luu": "images/brands/xerjoff.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Xerjoff perfume brand logo"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Tom Ford",
+      "ten": "Oud Wood",
+      "tep_luu": "images/products/tom-ford-oud-wood.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Tom Ford Oud Wood Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Tom Ford",
+      "ten": "Tobacco Vanille",
+      "tep_luu": "images/products/tom-ford-tobacco-vanille.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Tom Ford Tobacco Vanille Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Tom Ford",
+      "ten": "Lost Cherry",
+      "tep_luu": "images/products/tom-ford-lost-cherry.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Tom Ford Lost Cherry Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Tom Ford",
+      "ten": "Neroli Portofino",
+      "tep_luu": "images/products/tom-ford-neroli-portofino.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Tom Ford Neroli Portofino Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Diptyque",
+      "ten": "Philosykos",
+      "tep_luu": "images/products/diptyque-philosykos.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Diptyque Philosykos Eau de Toilette bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Diptyque",
+      "ten": "Do Son",
+      "tep_luu": "images/products/diptyque-do-son.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Diptyque Do Son Eau de Toilette bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Diptyque",
+      "ten": "Tam Dao",
+      "tep_luu": "images/products/diptyque-tam-dao.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Diptyque Tam Dao Eau de Toilette bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Maison Margiela",
+      "ten": "Replica Jazz Club",
+      "tep_luu": "images/products/maison-margiela-replica-jazz-club.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Maison Margiela Replica Jazz Club Eau de Toilette bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Maison Margiela",
+      "ten": "Replica By the Fireplace",
+      "tep_luu": "images/products/maison-margiela-replica-by-the-fireplace.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Maison Margiela Replica By the Fireplace Eau de Toilette bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Maison Margiela",
+      "ten": "Replica Lazy Sunday Morning",
+      "tep_luu": "images/products/maison-margiela-replica-lazy-sunday-morning.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Maison Margiela Replica Lazy Sunday Morning Eau de Toilette bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Maison Margiela",
+      "ten": "Replica Beach Walk",
+      "tep_luu": "images/products/maison-margiela-replica-beach-walk.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Maison Margiela Replica Beach Walk Eau de Toilette bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Creed",
+      "ten": "Aventus",
+      "tep_luu": "images/products/creed-aventus.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Creed Aventus Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Creed",
+      "ten": "Green Irish Tweed",
+      "tep_luu": "images/products/creed-green-irish-tweed.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Creed Green Irish Tweed Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Creed",
+      "ten": "Silver Mountain Water",
+      "tep_luu": "images/products/creed-silver-mountain-water.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Creed Silver Mountain Water Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Maison Francis Kurkdjian",
+      "ten": "Baccarat Rouge 540",
+      "tep_luu": "images/products/maison-francis-kurkdjian-baccarat-rouge-540.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Maison Francis Kurkdjian Baccarat Rouge 540 Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Maison Francis Kurkdjian",
+      "ten": "Aqua Universalis",
+      "tep_luu": "images/products/maison-francis-kurkdjian-aqua-universalis.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Maison Francis Kurkdjian Aqua Universalis Eau de Toilette bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Maison Francis Kurkdjian",
+      "ten": "Gentle Fluidity Gold",
+      "tep_luu": "images/products/maison-francis-kurkdjian-gentle-fluidity-gold.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Maison Francis Kurkdjian Gentle Fluidity Gold Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Byredo",
+      "ten": "Gypsy Water",
+      "tep_luu": "images/products/byredo-gypsy-water.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Byredo Gypsy Water Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Byredo",
+      "ten": "Blanche",
+      "tep_luu": "images/products/byredo-blanche.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Byredo Blanche Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Byredo",
+      "ten": "Mojave Ghost",
+      "tep_luu": "images/products/byredo-mojave-ghost.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Byredo Mojave Ghost Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Le Labo",
+      "ten": "Santal 33",
+      "tep_luu": "images/products/le-labo-santal-33.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Le Labo Santal 33 Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Le Labo",
+      "ten": "Another 13",
+      "tep_luu": "images/products/le-labo-another-13.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Le Labo Another 13 Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Parfums de Marly",
+      "ten": "Layton",
+      "tep_luu": "images/products/parfums-de-marly-layton.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Parfums de Marly Layton Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Parfums de Marly",
+      "ten": "Delina",
+      "tep_luu": "images/products/parfums-de-marly-delina.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Parfums de Marly Delina Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Parfums de Marly",
+      "ten": "Pegasus",
+      "tep_luu": "images/products/parfums-de-marly-pegasus.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Parfums de Marly Pegasus Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Jo Malone London",
+      "ten": "English Pear & Freesia",
+      "tep_luu": "images/products/jo-malone-london-english-pear-freesia.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Jo Malone London English Pear & Freesia Eau de Cologne bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Jo Malone London",
+      "ten": "Wood Sage & Sea Salt",
+      "tep_luu": "images/products/jo-malone-london-wood-sage-sea-salt.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Jo Malone London Wood Sage & Sea Salt Eau de Cologne bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Xerjoff",
+      "ten": "Naxos",
+      "tep_luu": "images/products/xerjoff-naxos.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Xerjoff Naxos Eau de Parfum bottle official product image"
+    },
+    {
+      "loai": "chaigoc",
+      "thuonghieu": "Xerjoff",
+      "ten": "Erba Pura",
+      "tep_luu": "images/products/xerjoff-erba-pura.jpg",
+      "duoi_anh": "jpg",
+      "tu_khoa_tim": "Xerjoff Erba Pura Eau de Parfum bottle official product image"
+    }
+  ]
+}
