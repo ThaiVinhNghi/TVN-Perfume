@@ -134,7 +134,7 @@
                         ?>
                             <tr>
                                 <td class="ps-3">
-                                    <span class="badge px-2 py-1 fw-bold" style="background: var(--luxury-black); color: var(--luxury-gold); font-family: monospace; font-size: 0.88rem; border: 1px dashed var(--luxury-gold);">
+                                    <span class="badge px-2 py-1 fw-bold" style="background: var(--luxury-black); color: var(--luxury-gold); font-family: var(--font-sans); font-size: 0.88rem; border: 1px dashed var(--luxury-gold);">
                                         <?= h($km['makm']) ?>
                                     </span>
                                 </td>

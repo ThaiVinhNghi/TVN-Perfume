@@ -1,4 +1,5 @@
 <?php
+date_default_timezone_set("Asia/Ho_Chi_Minh");
 class DATABASE{
     private static $dns = "mysql:host=localhost;dbname=nuochoa;port=3306";
     private static $username = "root";

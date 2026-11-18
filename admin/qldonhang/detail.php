@@ -94,9 +94,10 @@ $phiship = max(0, (float)$donhang["tongtien"] - $tienhang);
                         <tr>
                             <th class="text-muted fw-normal">Phương thức:</th>
                             <td>
-                                <?php if (($donhang["phuongthuc_tt"] ?? "cod") === "vnpay"): ?>
+                                <?php $isVnpay = strtolower((string)($donhang["hinhthucthanhtoan"] ?? "cod")) === "vnpay"; ?>
+                                <?php if ($isVnpay): ?>
                                     <span class="badge px-2 py-1" style="background: rgba(197, 168, 128, 0.2); color: var(--luxury-gold-dark); border: 1px solid var(--luxury-gold);">
-                                        VNPAY Sandbox
+                                        VNPAY
                                     </span>
                                 <?php else: ?>
                                     <span class="badge px-2 py-1 bg-light text-dark border">
@@ -110,7 +111,7 @@ $phiship = max(0, (float)$donhang["tongtien"] - $tienhang);
                             <td>
                                 <?php if (!empty($donhang["datt"])): ?>
                                     <span class="badge px-2 py-1" style="background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0;">
-                                        Đã thanh toán online
+                                        <?php echo $isVnpay ? "Đã thanh toán online" : "Đã thanh toán (COD)"; ?>
                                     </span>
                                     <?php if (!empty($donhang["vnp_transaction_no"])): ?>
                                         <span class="small text-muted ms-1">(Mã GD: #<?php echo h($donhang["vnp_transaction_no"]); ?>)</span>

@@ -269,7 +269,7 @@ if ($nguoidung_id > 0) {
                             <i class="bi bi-tag-fill text-warning me-1"></i> Ưu đãi &amp; Mã giảm giá
                         </label>
                         <div class="input-group">
-                            <input type="text" id="txtvoucher_input" class="form-control" placeholder="Nhập mã voucher (VD: TVNWELCOME)" style="text-transform: uppercase; font-family: monospace; font-weight: bold; font-size: 0.85rem; border-color: var(--luxury-border);">
+                            <input type="text" id="txtvoucher_input" class="form-control" placeholder="Nhập mã voucher (VD: TVNWELCOME)" style="text-transform: uppercase; font-family: var(--font-sans); font-weight: bold; font-size: 0.85rem; border-color: var(--luxury-border);">
                             <button type="button" class="btn btn-luxury-search px-3 fw-bold" id="btn_apply_voucher" style="font-size: 0.82rem;">
                                 Áp dụng
                             </button>

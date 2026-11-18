@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&subset=vietnamese&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&subset=vietnamese&display=swap');
 
 :root {
     --luxury-black: #121212;
@@ -12,7 +12,10 @@
     --luxury-text: #1d1b18;
     --luxury-muted: #6e6a65;
     --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
-    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-serif: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+    --bs-body-font-family: var(--font-sans);
+    --bs-font-sans-serif: var(--font-sans);
+    --bs-font-monospace: var(--font-sans);
 }
 
 body {
@@ -23,11 +26,17 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, h5, .font-serif, .luxury-heading {
-    font-family: var(--font-serif);
-    letter-spacing: 0.02em;
+h1, h2, h3, h4, h5, h6, .font-serif, .luxury-heading, .font-monospace, code, pre, kbd, samp {
+    font-family: var(--font-sans);
+    letter-spacing: 0.01em;
     color: var(--luxury-black);
-    font-weight: 500;
+    font-weight: 600;
+}
+
+.font-monospace, code, pre, kbd, samp {
+    font-family: var(--font-sans) !important;
+    font-weight: inherit;
+    color: inherit;
 }
 
 .luxury-topbar {

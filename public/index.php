@@ -836,6 +836,47 @@ switch ($action) {
         include("user_exchange.php");
         break;
 
+    case "trahang":
+        if (!$dadangnhap) {
+            chuyenhuong("index.php?action=dangnhap");
+        }
+        require_once("../model/doitra.php");
+        $dtModel = new DOITRA();
+        $nguoidung_id = (int)$_SESSION["nguoidung"]["id"];
+
+        if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST["action_gui_trahang"])) {
+            $donhang_id = (int)($_POST["donhang_id"] ?? 0);
+            $lydoChinh = trim($_POST["lydo_chinh"] ?? "");
+            $lydoChiTiet = trim($_POST["lydo_chitiet"] ?? "");
+            $nganHang = trim($_POST["nganhang"] ?? "");
+            $soTK = trim($_POST["sotaikhoan"] ?? "");
+            $chuTK = trim($_POST["chutaikhoan"] ?? "");
+
+            $checkQuyen = $dtModel->kiemTraDonHangDuocDoiTra($donhang_id, $nguoidung_id);
+            if (!$checkQuyen["duoc_doi"]) {
+                $_SESSION["trahang_err"] = $checkQuyen["thongbao"];
+            } elseif (empty($lydoChinh) && empty($lydoChiTiet)) {
+                $_SESSION["trahang_err"] = "Vui lòng cung cấp lý do trả hàng để shop hỗ trợ bạn tốt nhất.";
+            } elseif (empty($soTK) || empty($nganHang) || empty($chuTK)) {
+                $_SESSION["trahang_err"] = "Vui lòng nhập đầy đủ thông tin tài khoản ngân hàng để nhận tiền hoàn.";
+            } else {
+                $lyDoTongHop = "Lý do: " . ($lydoChinh ? "[$lydoChinh] " : "") . $lydoChiTiet;
+                $lyDoTongHop .= " | TT Hoàn tiền: $nganHang - STK: $soTK - Chủ TK: " . mb_strtoupper($chuTK, "UTF-8");
+                $ok = $dtModel->guiYeuCau($donhang_id, $nguoidung_id, "Trả hàng", $lyDoTongHop, null, 0);
+                if ($ok) {
+                    $_SESSION["trahang_msg"] = "Gửi yêu cầu trả hàng & hoàn tiền thành công! Đội ngũ TVN Perfume sẽ liên hệ xác nhận và tiến hành hoàn tiền cho bạn.";
+                } else {
+                    $_SESSION["trahang_err"] = "Không thể gửi yêu cầu vào lúc này. Vui lòng thử lại.";
+                }
+            }
+            chuyenhuong("index.php?action=trahang");
+        }
+
+        $dsDonHangTra = $dtModel->layDanhSachDonHangKhaDungDoiTra($nguoidung_id);
+        $dsYeuCauDaGui = $dtModel->layTheoNguoiDung($nguoidung_id);
+        include("user_return.php");
+        break;
+
     case "tracuudon":
         $madon = (int)($_GET["txtmadon"] ?? 0);
         $sdt = trim($_GET["txtsdt"] ?? "");

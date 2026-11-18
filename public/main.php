@@ -128,7 +128,7 @@
             </div>
             <div class="d-flex align-items-center gap-2 mt-2 mt-md-0">
                 <span class="text-muted small">Kết thúc sau:</span>
-                <div class="d-flex align-items-center gap-1 font-monospace fw-bold" style="color: var(--luxury-black);">
+                <div class="d-flex align-items-center gap-1 fw-bold" style="color: var(--luxury-black); font-variant-numeric: tabular-nums;">
                     <span class="px-2 py-1 rounded bg-dark text-white" style="font-size: 0.85rem;">08</span>:
                     <span class="px-2 py-1 rounded bg-dark text-white" style="font-size: 0.85rem;">45</span>:
                     <span class="px-2 py-1 rounded bg-dark text-white" style="font-size: 0.85rem;">12</span>
@@ -179,28 +179,6 @@
                     </div>
                 </div>
             <?php endforeach; ?>
-        </div>
-
-
-        <div class="mt-4 p-4 p-lg-5 rounded-1 text-white position-relative overflow-hidden" style="background: linear-gradient(135deg, #121212 0%, #241e18 100%); border: 1px solid rgba(197, 168, 128, 0.45);">
-            <div class="row align-items-center g-4">
-                <div class="col-lg-8">
-                    <span class="text-uppercase d-block mb-2" style="font-size: 0.72rem; letter-spacing: 0.22em; color: var(--luxury-gold-light); font-weight: 600;">
-                        Bespoke Gift Atelier · Tiết kiệm đến 18%
-                    </span>
-                    <h3 class="text-white mb-2" style="font-family: var(--font-serif); font-size: clamp(1.6rem, 2.8vw, 2.25rem); font-weight: 500;">
-                        Tự Phối Hộp <em>Discovery Set</em> Cá Nhân Hóa
-                    </h3>
-                    <p class="mb-0 small" style="color: rgba(255, 255, 255, 0.85); max-width: 600px; line-height: 1.65;">
-                        Tự tay lựa chọn 3 hoặc 5 mùi hương Niche yêu thích (2ml / 5ml) vào hộp quà nhung đen cao cấp, miễn phí khắc tên mạ vàng trên nắp hộp &amp; thiệp lời nhắn xem trước trực tiếp.
-                    </p>
-                </div>
-                <div class="col-lg-4 text-lg-end">
-                    <a href="index.php?action=discoveryset" class="btn-luxury-primary d-inline-flex align-items-center gap-2">
-                        <i class="bi bi-gift"></i> Tự phối hộp ngay
-                    </a>
-                </div>
-            </div>
         </div>
     </div>
 </section>
@@ -265,28 +243,6 @@
         <div class="text-center mt-5">
             <a href="index.php?action=group" class="btn-luxury-primary">Xem tất cả bộ sưu tập <i class="bi bi-arrow-right ms-2"></i></a>
         </div>
-
-
-        <div class="mt-4 p-4 p-lg-5 rounded-1 text-white position-relative overflow-hidden" style="background: linear-gradient(135deg, #121212 0%, #241e18 100%); border: 1px solid rgba(197, 168, 128, 0.45);">
-            <div class="row align-items-center g-4">
-                <div class="col-lg-8">
-                    <span class="text-uppercase d-block mb-2" style="font-size: 0.72rem; letter-spacing: 0.22em; color: var(--luxury-gold-light); font-weight: 600;">
-                        Bespoke Gift Atelier · Tiết kiệm đến 18%
-                    </span>
-                    <h3 class="text-white mb-2" style="font-family: var(--font-serif); font-size: clamp(1.6rem, 2.8vw, 2.25rem); font-weight: 500;">
-                        Tự Phối Hộp <em>Discovery Set</em> Cá Nhân Hóa
-                    </h3>
-                    <p class="mb-0 small" style="color: rgba(255, 255, 255, 0.85); max-width: 600px; line-height: 1.65;">
-                        Tự tay lựa chọn 3 hoặc 5 mùi hương Niche yêu thích (2ml / 5ml) vào hộp quà nhung đen cao cấp, miễn phí khắc tên mạ vàng trên nắp hộp &amp; thiệp lời nhắn xem trước trực tiếp.
-                    </p>
-                </div>
-                <div class="col-lg-4 text-lg-end">
-                    <a href="index.php?action=discoveryset" class="btn-luxury-primary d-inline-flex align-items-center gap-2">
-                        <i class="bi bi-gift"></i> Tự phối hộp ngay
-                    </a>
-                </div>
-            </div>
-        </div>
     </div>
 </section>
 
@@ -336,28 +292,6 @@
                 </div>
             <?php endforeach; ?>
         </div>
-
-
-        <div class="mt-4 p-4 p-lg-5 rounded-1 text-white position-relative overflow-hidden" style="background: linear-gradient(135deg, #121212 0%, #241e18 100%); border: 1px solid rgba(197, 168, 128, 0.45);">
-            <div class="row align-items-center g-4">
-                <div class="col-lg-8">
-                    <span class="text-uppercase d-block mb-2" style="font-size: 0.72rem; letter-spacing: 0.22em; color: var(--luxury-gold-light); font-weight: 600;">
-                        Bespoke Gift Atelier · Tiết kiệm đến 18%
-                    </span>
-                    <h3 class="text-white mb-2" style="font-family: var(--font-serif); font-size: clamp(1.6rem, 2.8vw, 2.25rem); font-weight: 500;">
-                        Tự Phối Hộp <em>Discovery Set</em> Cá Nhân Hóa
-                    </h3>
-                    <p class="mb-0 small" style="color: rgba(255, 255, 255, 0.85); max-width: 600px; line-height: 1.65;">
-                        Tự tay lựa chọn 3 hoặc 5 mùi hương Niche yêu thích (2ml / 5ml) vào hộp quà nhung đen cao cấp, miễn phí khắc tên mạ vàng trên nắp hộp &amp; thiệp lời nhắn xem trước trực tiếp.
-                    </p>
-                </div>
-                <div class="col-lg-4 text-lg-end">
-                    <a href="index.php?action=discoveryset" class="btn-luxury-primary d-inline-flex align-items-center gap-2">
-                        <i class="bi bi-gift"></i> Tự phối hộp ngay
-                    </a>
-                </div>
-            </div>
-        </div>
     </div>
 </section>
 <?php endif; ?>
@@ -394,28 +328,6 @@
                 </div>
             </div>
         </div>
-
-
-        <div class="mt-4 p-4 p-lg-5 rounded-1 text-white position-relative overflow-hidden" style="background: linear-gradient(135deg, #121212 0%, #241e18 100%); border: 1px solid rgba(197, 168, 128, 0.45);">
-            <div class="row align-items-center g-4">
-                <div class="col-lg-8">
-                    <span class="text-uppercase d-block mb-2" style="font-size: 0.72rem; letter-spacing: 0.22em; color: var(--luxury-gold-light); font-weight: 600;">
-                        Bespoke Gift Atelier · Tiết kiệm đến 18%
-                    </span>
-                    <h3 class="text-white mb-2" style="font-family: var(--font-serif); font-size: clamp(1.6rem, 2.8vw, 2.25rem); font-weight: 500;">
-                        Tự Phối Hộp <em>Discovery Set</em> Cá Nhân Hóa
-                    </h3>
-                    <p class="mb-0 small" style="color: rgba(255, 255, 255, 0.85); max-width: 600px; line-height: 1.65;">
-                        Tự tay lựa chọn 3 hoặc 5 mùi hương Niche yêu thích (2ml / 5ml) vào hộp quà nhung đen cao cấp, miễn phí khắc tên mạ vàng trên nắp hộp &amp; thiệp lời nhắn xem trước trực tiếp.
-                    </p>
-                </div>
-                <div class="col-lg-4 text-lg-end">
-                    <a href="index.php?action=discoveryset" class="btn-luxury-primary d-inline-flex align-items-center gap-2">
-                        <i class="bi bi-gift"></i> Tự phối hộp ngay
-                    </a>
-                </div>
-            </div>
-        </div>
     </div>
 </section>
 
@@ -437,28 +349,6 @@
                     </div>
                 </form>
                 <div id="luxury-newsletter-feedback" class="alert alert-success mt-3 py-2 px-3 small rounded-0 d-none"></div>
-            </div>
-        </div>
-
-
-        <div class="mt-4 p-4 p-lg-5 rounded-1 text-white position-relative overflow-hidden" style="background: linear-gradient(135deg, #121212 0%, #241e18 100%); border: 1px solid rgba(197, 168, 128, 0.45);">
-            <div class="row align-items-center g-4">
-                <div class="col-lg-8">
-                    <span class="text-uppercase d-block mb-2" style="font-size: 0.72rem; letter-spacing: 0.22em; color: var(--luxury-gold-light); font-weight: 600;">
-                        Bespoke Gift Atelier · Tiết kiệm đến 18%
-                    </span>
-                    <h3 class="text-white mb-2" style="font-family: var(--font-serif); font-size: clamp(1.6rem, 2.8vw, 2.25rem); font-weight: 500;">
-                        Tự Phối Hộp <em>Discovery Set</em> Cá Nhân Hóa
-                    </h3>
-                    <p class="mb-0 small" style="color: rgba(255, 255, 255, 0.85); max-width: 600px; line-height: 1.65;">
-                        Tự tay lựa chọn 3 hoặc 5 mùi hương Niche yêu thích (2ml / 5ml) vào hộp quà nhung đen cao cấp, miễn phí khắc tên mạ vàng trên nắp hộp &amp; thiệp lời nhắn xem trước trực tiếp.
-                    </p>
-                </div>
-                <div class="col-lg-4 text-lg-end">
-                    <a href="index.php?action=discoveryset" class="btn-luxury-primary d-inline-flex align-items-center gap-2">
-                        <i class="bi bi-gift"></i> Tự phối hộp ngay
-                    </a>
-                </div>
             </div>
         </div>
     </div>

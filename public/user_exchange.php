@@ -37,6 +37,9 @@ $demYeuCau = count($dsYeuCau);
             <a href="index.php?action=doihang" class="btn btn-luxury-search rounded-pill px-3 py-2 fw-semibold">
                 <i class="bi bi-arrow-repeat me-1"></i> Đổi hàng
             </a>
+            <a href="index.php?action=trahang" class="btn btn-outline-dark rounded-pill px-3 py-2 fw-semibold">
+                <i class="bi bi-arrow-return-left me-1"></i> Trả hàng
+            </a>
         </div>
         <span class="text-muted small">Xin chào, <strong><?php echo h($hoten); ?></strong></span>
     </div>
@@ -142,6 +145,9 @@ $demYeuCau = count($dsYeuCau);
                                             <button type="button" class="btn btn-luxury-search btn-sm rounded-pill px-3 py-1 fw-semibold" data-bs-toggle="modal" data-bs-target="#modalDoi_<?php echo (int)$dh['id']; ?>">
                                                 <i class="bi bi-arrow-repeat me-1"></i> Yêu cầu đổi hàng
                                             </button>
+                                            <a href="index.php?action=trahang" class="btn btn-outline-danger btn-sm rounded-pill px-3 py-1 fw-semibold">
+                                                <i class="bi bi-arrow-return-left me-1"></i> Trả hàng hoàn tiền
+                                            </a>
                                         <?php else: ?>
                                             <span class="badge bg-warning-subtle text-dark border px-3 py-2 small fw-semibold" title="<?php echo h($dh['lydo_dieukien']); ?>">
                                                 <i class="bi bi-lock-fill me-1 text-warning"></i> <?php echo h($dh["lydo_dieukien"]); ?>

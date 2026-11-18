@@ -26,7 +26,7 @@ class THONGKE {
             $cmd1->execute();
             $tongDoanhThuHoanTat = (float)$cmd1->fetchColumn();
 
-            $cmd2 = $db->prepare("SELECT IFNULL(SUM(sotienhoanlai), 0) FROM donhang");
+            $cmd2 = $db->prepare("SELECT IFNULL(SUM(sotienhoanlai), 0) FROM donhang WHERE trangthai = 4");
             $cmd2->execute();
             $tongTienHoanDoiHang = (float)$cmd2->fetchColumn();
 

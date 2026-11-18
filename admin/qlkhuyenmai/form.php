@@ -28,7 +28,7 @@
                 <div class="row g-3">
                     <div class="col-md-6">
                         <label class="form-label fw-semibold">Mã Voucher <span class="text-danger">*</span></label>
-                        <input type="text" name="makm" class="form-control" style="text-transform: uppercase; font-family: monospace; font-weight: bold; letter-spacing: 0.05em;" placeholder="VD: NICHE100K, TVNLUXURY..." value="<?= h($km['makm'] ?? '') ?>" required>
+                        <input type="text" name="makm" class="form-control" style="text-transform: uppercase; font-family: var(--font-sans); font-weight: bold; letter-spacing: 0.05em;" placeholder="VD: NICHE100K, TVNLUXURY..." value="<?= h($km['makm'] ?? '') ?>" required>
                         <div class="form-text">Mã viết liền không dấu, khách hàng sẽ nhập mã này khi thanh toán.</div>
                     </div>
 

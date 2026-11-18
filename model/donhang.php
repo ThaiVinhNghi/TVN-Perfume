@@ -457,7 +457,8 @@ class DONHANG {
     public function laydonhangadmin($id) {
         $dbcon = DATABASE::connect();
         $cmd = $dbcon->prepare(
-            "SELECT d.id, d.ngay, d.tongtien, d.trangthai, d.ghichu,
+            "SELECT d.id, d.ngay, d.tongtien, d.phivanchuyen, d.sotienhoanlai, d.trangthai, d.ghichu,
+                    d.hinhthucthanhtoan, d.datt, d.vnp_transaction_no,
                     n.hoten, n.email, n.sodienthoai, dc.diachi
              FROM donhang d
              JOIN nguoidung n ON n.id = d.nguoidung_id
@@ -509,7 +510,10 @@ class DONHANG {
             throw new Exception("Trạng thái không hợp lệ.");
         }
         $dbcon = DATABASE::connect();
-        $cmd = $dbcon->prepare("UPDATE donhang SET trangthai = :moi WHERE id = :id AND trangthai = :cu");
+        $sql = ($moi === 4)
+            ? "UPDATE donhang SET trangthai = :moi, datt = 1 WHERE id = :id AND trangthai = :cu"
+            : "UPDATE donhang SET trangthai = :moi WHERE id = :id AND trangthai = :cu";
+        $cmd = $dbcon->prepare($sql);
         $cmd->bindValue(":moi", $moi, PDO::PARAM_INT);
         $cmd->bindValue(":id", $id);
         $cmd->bindValue(":cu", $moi - 1, PDO::PARAM_INT);

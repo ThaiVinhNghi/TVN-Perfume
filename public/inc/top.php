@@ -14,7 +14,7 @@ if (isset($_SESSION["nguoidung"]) && in_array((int)($_SESSION["nguoidung"]["loai
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&subset=vietnamese&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&subset=vietnamese&display=swap" rel="stylesheet">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
         <link href="css/main.css?v=<?php echo time(); ?>" rel="stylesheet">
@@ -98,6 +98,7 @@ if (isset($_SESSION["nguoidung"]) && in_array((int)($_SESSION["nguoidung"]["loai
                                     <li><a class="dropdown-item py-2" href="index.php?action=sothich"><i class="bi bi-stars me-2"></i> Gu hương &amp; Sở thích</a></li>
                                     <li><a class="dropdown-item py-2" href="index.php?action=danhgiasanpham"><i class="bi bi-chat-heart me-2"></i> Đánh giá sản phẩm</a></li>
                                     <li><a class="dropdown-item py-2" href="index.php?action=doihang"><i class="bi bi-arrow-repeat me-2"></i> Đổi hàng</a></li>
+                                    <li><a class="dropdown-item py-2" href="index.php?action=trahang"><i class="bi bi-arrow-return-left me-2"></i> Trả hàng &amp; Hoàn tiền</a></li>
                                     <li><a class="dropdown-item py-2" href="index.php?action=doimatkhau"><i class="bi bi-key me-2"></i> Đổi mật khẩu</a></li>
                                     <li><hr class="dropdown-divider my-1"></li>
                                     <li><a class="dropdown-item py-2 text-danger" href="index.php?action=dangxuat"><i class="bi bi-box-arrow-right me-2"></i> Đăng xuất</a></li>

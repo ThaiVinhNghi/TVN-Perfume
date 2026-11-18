@@ -46,7 +46,7 @@ class GUIEMAIL {
 
             $mail->isHTML(true);
             $mail->Body = "
-            <div style='font-family: Arial, sans-serif; max-width: 650px; margin: auto; border: 1px solid #e2e8f0; border-radius: 12px; padding: 25px; background: #fff;'>
+            <div style='font-family: \"Be Vietnam Pro\", -apple-system, BlinkMacSystemFont, sans-serif; max-width: 650px; margin: auto; border: 1px solid #e2e8f0; border-radius: 12px; padding: 25px; background: #fff;'>
                 <div style='text-align: center; border-bottom: 2px solid #f1f5f9; padding-bottom: 15px;'>
                     <h2 style='color: #0f172a; margin: 0;'>NICHE PERFUMERY & DECANT LAB</h2>
                     <p style='color: #64748b; font-size: 13px;'>Hương thơm đích thực - Tinh hoa chiết xuất</p>

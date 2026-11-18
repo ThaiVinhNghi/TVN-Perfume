@@ -13,6 +13,7 @@
 	<link href="../inc/css/app.css?v=<?php echo time(); ?>" rel="stylesheet">
 	<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 	<script src="../inc/js/app.js"></script>
+	<script>if(window.Chart){if(Chart.defaults&&Chart.defaults.font){Chart.defaults.font.family="'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif";}if(Chart.defaults&&Chart.defaults.global){Chart.defaults.global.defaultFontFamily="'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif";}}</script>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&subset=vietnamese&display=swap" rel="stylesheet">

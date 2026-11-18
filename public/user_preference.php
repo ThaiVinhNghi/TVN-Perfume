@@ -79,6 +79,9 @@ $dsGioiTinh = [
             <a href="index.php?action=doihang" class="btn btn-outline-dark rounded-pill px-3 py-2 fw-semibold">
                 <i class="bi bi-arrow-repeat me-1"></i> Đổi hàng
             </a>
+            <a href="index.php?action=trahang" class="btn btn-outline-dark rounded-pill px-3 py-2 fw-semibold">
+                <i class="bi bi-arrow-return-left me-1"></i> Trả hàng
+            </a>
         </div>
         <span class="text-muted small">Xin chào, <strong><?php echo h($hoten); ?></strong></span>
     </div>

@@ -115,16 +115,28 @@ class DOITRA {
                 $chenhLech = $tongTienCu - $tongTienMoi;
                 $tienHoanLai = ($chenhLech > 0) ? $chenhLech : 0;
 
-                $cmdUpDH = $db->prepare(
-                    "UPDATE donhang 
-                     SET tongtien = :tongmoi, sotienhoanlai = :hoanlai, ghichu = CONCAT(IFNULL(ghichu,''), ' | Đã đổi sang ', :tenmoi)
-                     WHERE id = :dh"
-                );
-                $cmdUpDH->bindValue(":tongmoi", $tongTienMoi);
-                $cmdUpDH->bindValue(":hoanlai", $tienHoanLai);
-                $cmdUpDH->bindValue(":tenmoi", $spMoi['tenchai'] . " (" . $spMoi['dungtich'] . "ml)");
-                $cmdUpDH->bindValue(":dh", $donhang_id, PDO::PARAM_INT);
-                $cmdUpDH->execute();
+                if ($chenhLech > 0) {
+                    $cmdUpDH = $db->prepare(
+                        "UPDATE donhang 
+                         SET sotienhoanlai = :hoanlai, ghichu = CONCAT(IFNULL(ghichu,''), ' | Đã đổi sang ', :tenmoi, ' (Hoàn thừa: ', :hoanlaistr, 'đ)')
+                         WHERE id = :dh"
+                    );
+                    $cmdUpDH->bindValue(":hoanlai", $tienHoanLai);
+                    $cmdUpDH->bindValue(":hoanlaistr", number_format($tienHoanLai, 0, ',', '.'));
+                    $cmdUpDH->bindValue(":tenmoi", $spMoi['tenchai'] . " (" . $spMoi['dungtich'] . "ml)");
+                    $cmdUpDH->bindValue(":dh", $donhang_id, PDO::PARAM_INT);
+                    $cmdUpDH->execute();
+                } else {
+                    $cmdUpDH = $db->prepare(
+                        "UPDATE donhang 
+                         SET tongtien = :tongmoi, sotienhoanlai = 0, ghichu = CONCAT(IFNULL(ghichu,''), ' | Đã đổi sang ', :tenmoi)
+                         WHERE id = :dh"
+                    );
+                    $cmdUpDH->bindValue(":tongmoi", $tongTienMoi);
+                    $cmdUpDH->bindValue(":tenmoi", $spMoi['tenchai'] . " (" . $spMoi['dungtich'] . "ml)");
+                    $cmdUpDH->bindValue(":dh", $donhang_id, PDO::PARAM_INT);
+                    $cmdUpDH->execute();
+                }
 
                 $cmdUpDT = $db->prepare("UPDATE doitra SET sotienlech = :sotienlech WHERE id = :id");
                 $cmdUpDT->bindValue(":sotienlech", $chenhLech);
