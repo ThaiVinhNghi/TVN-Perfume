@@ -56,7 +56,7 @@ $loi = "";
 $old = [];
 $dadangnhap = isset($_SESSION["nguoidung"]["id"]);
 
-$thaotacghi = ["chovaogio", "capnhatgio", "xoamotmau", "xoagiohang", "xulythanhtoan", "xulydangnhap", "xulydangky", "themdanhgia"];
+$thaotacghi = ["chovaogio", "capnhatgio", "xoamotmau", "xoagiohang", "xulythanhtoan", "xulydangnhap", "xulydangnhapgoogle", "xulydangky", "themdanhgia"];
 if (in_array($action, $thaotacghi) && $_SERVER["REQUEST_METHOD"] !== "POST") {
     $action = "xem";
 }
@@ -222,7 +222,51 @@ switch ($action) {
         }
         break;
 
-    case "xulydangky":
+    case "xulydangnhapgoogle":
+        $email = strtolower(trim($_POST["google_email"] ?? ""));
+        $hoten = trim($_POST["google_name"] ?? "");
+        if ($email === "" || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+            $loi = "Địa chỉ Gmail không hợp lệ.";
+            $action = "dangnhap";
+            break;
+        }
+        $nd = new NGUOIDUNG();
+        $user = $nd->laythongtinnguoidung($email);
+        if ($user) {
+            if ((int)($user["trangthai"] ?? 1) !== 1) {
+                $loi = "Tài khoản này đã bị tạm khóa. Vui lòng liên hệ quản trị viên.";
+                $action = "dangnhap";
+                break;
+            }
+            if (in_array((int)($user["loai"] ?? 0), [1, 2], true)) {
+                $loi = "Tài khoản quản trị/nhân viên không được phép đăng nhập vào website bán hàng.";
+                $action = "dangnhap";
+                break;
+            }
+        } else {
+            if ($hoten === "") {
+                $parts = explode("@", $email);
+                $hoten = ucfirst($parts[0]);
+            }
+            $matkhau_ngaunhien = bin2hex(random_bytes(8));
+            $id_moi = $nd->themnguoidung($email, $matkhau_ngaunhien, "", $hoten, 3);
+            if (!$id_moi) {
+                $loi = "Không thể đăng nhập bằng Gmail vào lúc này. Vui lòng thử lại sau.";
+                $action = "dangnhap";
+                break;
+            }
+            $user = $nd->laythongtinnguoidung($email);
+        }
+        $_SESSION["nguoidung"] = $user;
+        if ((int)($user["loai"] ?? 3) === 3) {
+            require_once("../model/sothich.php");
+            $st = new SOTHICH();
+            if (!$st->daKhaoSat((int)$user["id"])) {
+                $_SESSION["show_survey_modal"] = true;
+            }
+        }
+        chuyenhuong("index.php");
+        break;
         $hoten = trim($_POST["txthoten"] ?? "");
         $email = trim($_POST["txtemail"] ?? "");
         $sodt = preg_replace('/\s+/', '', trim($_POST["txtsodt"] ?? ""));

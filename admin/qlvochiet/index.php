@@ -6,8 +6,8 @@ require("../../model/database.php");
 require("../../model/vochiet.php");
 require("../../model/discoveryset.php");
 
-if (!isset($_SESSION["nguoidung"]) || !in_array((int)($_SESSION["nguoidung"]["loai"] ?? 0), [1, 2], true)) {
-    header("location:../ktnguoidung/index.php");
+if (!isset($_SESSION["nguoidung"]) || (int)($_SESSION["nguoidung"]["loai"] ?? 0) !== 1) {
+    header("location:../ktnguoidung/index.php?thongbao=khongcoquyen");
     exit();
 }
 

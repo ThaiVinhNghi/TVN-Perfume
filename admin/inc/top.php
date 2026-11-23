@@ -95,33 +95,35 @@
 						</li>
 					<?php } ?>
 
-					<li class="sidebar-header text-info">
-						KHO &amp; SẢN PHẨM
-					</li>
+					<?php if (isset($_SESSION["nguoidung"]) && (int)$_SESSION["nguoidung"]["loai"] === 1) { ?>
+						<li class="sidebar-header text-info">
+							KHO &amp; SẢN PHẨM
+						</li>
 
-					<li class="sidebar-item <?php if (strpos($_SERVER['REQUEST_URI'], "qlchaigoc") !== false) echo "active"; ?>">
-						<a class="sidebar-link" href="../qlchaigoc/index.php">
-							<i class="align-middle" data-feather="package"></i> <span class="align-middle">Quản lý chai gốc</span>
-						</a>
-					</li>
+						<li class="sidebar-item <?php if (strpos($_SERVER['REQUEST_URI'], "qlchaigoc") !== false) echo "active"; ?>">
+							<a class="sidebar-link" href="../qlchaigoc/index.php">
+								<i class="align-middle" data-feather="package"></i> <span class="align-middle">Quản lý chai gốc</span>
+							</a>
+						</li>
 
-					<li class="sidebar-item <?php if (strpos($_SERVER['REQUEST_URI'], "qlvochiet") !== false) echo "active"; ?>">
-						<a class="sidebar-link" href="../qlvochiet/index.php">
-							<i class="align-middle" data-feather="box"></i> <span class="align-middle">Quản lý vỏ chai chiết</span>
-						</a>
-					</li>
+						<li class="sidebar-item <?php if (strpos($_SERVER['REQUEST_URI'], "qlvochiet") !== false) echo "active"; ?>">
+							<a class="sidebar-link" href="../qlvochiet/index.php">
+								<i class="align-middle" data-feather="box"></i> <span class="align-middle">Quản lý vỏ chai chiết</span>
+							</a>
+						</li>
 
-					<li class="sidebar-item <?php if (strpos($_SERVER['REQUEST_URI'], "qlthuonghieu") !== false) echo "active"; ?>">
-						<a class="sidebar-link" href="../qlthuonghieu/index.php">
-							<i class="align-middle" data-feather="grid"></i> <span class="align-middle">Quản lý thương hiệu</span>
-						</a>
-					</li>
+						<li class="sidebar-item <?php if (strpos($_SERVER['REQUEST_URI'], "qlthuonghieu") !== false) echo "active"; ?>">
+							<a class="sidebar-link" href="../qlthuonghieu/index.php">
+								<i class="align-middle" data-feather="grid"></i> <span class="align-middle">Quản lý thương hiệu</span>
+							</a>
+						</li>
 
-					<li class="sidebar-item <?php if (strpos($_SERVER['REQUEST_URI'], "qlnhomhuong") !== false) echo "active"; ?>">
-						<a class="sidebar-link" href="../qlnhomhuong/index.php">
-							<i class="align-middle" data-feather="layers"></i> <span class="align-middle">Quản lý nhóm hương</span>
-						</a>
-					</li>
+						<li class="sidebar-item <?php if (strpos($_SERVER['REQUEST_URI'], "qlnhomhuong") !== false) echo "active"; ?>">
+							<a class="sidebar-link" href="../qlnhomhuong/index.php">
+								<i class="align-middle" data-feather="layers"></i> <span class="align-middle">Quản lý nhóm hương</span>
+							</a>
+						</li>
+					<?php } ?>
 
 					<?php if (isset($_SESSION["nguoidung"]) && (int)$_SESSION["nguoidung"]["loai"] === 1) { ?>
 						<li class="sidebar-header text-info">
@@ -152,79 +154,14 @@
 
 				<div class="navbar-collapse collapse">
 					<ul class="navbar-nav navbar-align align-items-center">
-						<li class="nav-item dropdown">
-							<a class="nav-icon dropdown-toggle" href="#" id="alertsDropdown" data-bs-toggle="dropdown">
-								<div class="position-relative">
-									<i class="align-middle" data-feather="bell"></i>
-									<span class="indicator">1</span>
-								</div>
-							</a>
-							<div class="dropdown-menu dropdown-menu-lg dropdown-menu-end py-0" aria-labelledby="alertsDropdown">
-								<div class="dropdown-menu-header">
-									1 thông báo mới
-								</div>
-								<div class="list-group">
-									<a href="#" class="list-group-item">
-										<div class="row g-0 align-items-center">
-											<div class="col-2">
-												<i class="text-danger" data-feather="alert-circle"></i>
-											</div>
-											<div class="col-10">
-												<div class="text-dark">Đơn hàng mới</div>
-												<div class="text-muted small mt-1">Xem danh sách đơn hàng chờ xác nhận.</div>
-												<div class="text-muted small mt-1">5 phút trước</div>
-											</div>
-										</div>
-									</a>
-
-								</div>
-								<div class="dropdown-menu-footer">
-									<a href="#" class="text-muted">Tất cả thông báo</a>
-								</div>
-							</div>
-						</li>
-						<li class="nav-item dropdown">
-							<a class="nav-icon dropdown-toggle" href="#" id="messagesDropdown" data-bs-toggle="dropdown">
-								<div class="position-relative">
-									<i class="align-middle" data-feather="message-square"></i>
-									<span class="indicator">1</span>
-								</div>
-							</a>
-							<div class="dropdown-menu dropdown-menu-lg dropdown-menu-end py-0" aria-labelledby="messagesDropdown">
-								<div class="dropdown-menu-header">
-									<div class="position-relative">
-										1 tin nhắn mới
-									</div>
-								</div>
-								<div class="list-group">
-									<a href="#" class="list-group-item">
-										<div class="row g-0 align-items-center">
-											<div class="col-2">
-												<?php
-												$hinhanh = $_SESSION["nguoidung"]["hinhanh"] ?? "";
-
-												if (empty($hinhanh) || !file_exists("../../images/users/" . $hinhanh)) {
-													$imgSrc = "../../images/users/user.png";
-												} else {
-													$imgSrc = "../../images/users/" . $hinhanh;
-												}
-												?>
-												<img src="<?php echo htmlspecialchars($imgSrc, ENT_QUOTES, "UTF-8"); ?>" class="avatar img-fluid rounded-circle" alt="<?php echo htmlspecialchars($_SESSION["nguoidung"]["hoten"] ?? "", ENT_QUOTES, "UTF-8"); ?>">
-											</div>
-											<div class="col-10 ps-2">
-												<div class="text-dark">Hệ thống</div>
-												<div class="text-muted small mt-1">Chào mừng bạn đến với trang quản trị nước hoa niche.</div>
-												<div class="text-muted small mt-1">Hôm nay</div>
-											</div>
-										</div>
-									</a>
-
-								</div>
-								<div class="dropdown-menu-footer">
-									<a href="#" class="text-muted">Tất cả tin nhắn</a>
-								</div>
-							</div>
-						</li>
+						<?php
+						$hinhanh = $_SESSION["nguoidung"]["hinhanh"] ?? "";
+						if (empty($hinhanh) || !file_exists("../../images/users/" . $hinhanh)) {
+							$imgSrc = "../../images/users/user.png";
+						} else {
+							$imgSrc = "../../images/users/" . $hinhanh;
+						}
+						?>
 
 
 						<li class="nav-item dropdown">

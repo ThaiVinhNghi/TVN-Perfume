@@ -224,7 +224,9 @@ function tien_fmt($x) {
             <div class="card shadow-sm border-0 mb-4">
                 <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
                     <h5 class="card-title mb-0 fw-bold"><i class="align-middle me-2" data-feather="award"></i> Top 5 nước hoa bán chạy</h5>
+                    <?php if ((int)($_SESSION["nguoidung"]["loai"] ?? 0) === 1): ?>
                     <a href="../qlchaigoc/index.php" class="small text-info text-decoration-none">Xem tất cả</a>
+                    <?php endif; ?>
                 </div>
                 <div class="table-responsive">
                     <table class="table table-hover align-middle mb-0">
@@ -302,9 +304,13 @@ function tien_fmt($x) {
                                             <?php echo ml_fmt($k["dungtichnhonhat"]); ?> ml
                                         </td>
                                         <td class="text-end">
+                                            <?php if ((int)($_SESSION["nguoidung"]["loai"] ?? 0) === 1): ?>
                                             <a href="../qlchaigoc/index.php?action=nhap&id=<?php echo (int)$k["id"]; ?>" class="btn btn-outline-info btn-sm">
                                                 <i class="align-middle" data-feather="plus"></i> Nhập ml
                                             </a>
+                                            <?php else: ?>
+                                            <span class="text-muted small">Chỉ xem</span>
+                                            <?php endif; ?>
                                         </td>
                                     </tr>
                                 <?php endforeach; ?>

@@ -5,8 +5,8 @@ if (session_status() === PHP_SESSION_NONE) {
 require("../../model/database.php");
 require("../../model/thuonghieu.php");
 
-if (!isset($_SESSION["nguoidung"]) || !in_array((int)($_SESSION["nguoidung"]["loai"] ?? 0), [1, 2], true)) {
-    header("location:../ktnguoidung/index.php");
+if (!isset($_SESSION["nguoidung"]) || (int)($_SESSION["nguoidung"]["loai"] ?? 0) !== 1) {
+    header("location:../ktnguoidung/index.php?thongbao=khongcoquyen");
     exit();
 }
 
